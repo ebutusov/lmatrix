@@ -18,7 +18,7 @@ cargo clippy --target x86_64-pc-windows-gnu --all-targets -- -D warnings   # Win
 ./tests/e2e_tmux.sh                       # end-to-end in detached tmux (~1 min, needs tmux)
 ```
 
-Formatting uses `rustfmt.toml` (`hard_tabs = true`). Run `cargo fmt` after editing.
+Formatting uses rustfmt defaults (4-space indent). Run `cargo fmt` after editing.
 
 ## Architecture
 
